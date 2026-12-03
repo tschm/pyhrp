@@ -99,6 +99,16 @@ typechecker = "both"
 # version is dynamic and skips those two assertions; there is no older version to pin.
 pytest-rhiza = "pytest-rhiza==0.6.0"
 
+# scipy is BSD-3-Clause, but its wheel's License metadata is the whole bundled LICENSES
+# text, which includes the vendored libgfortran/libquadmath runtime -- "GPL-3.0-or-later
+# WITH GCC-exception-3.1" and "LGPL-2.1-or-later".
+# `--fail-on=GPL;LGPL;AGPL --partial-match` matches those substrings and fails the
+# `license` gate. That is no copyleft obligation -- the GCC runtime exception permits
+# linking non-GPL code -- so this is a false positive: exempt scipy by name rather than
+# loosening the fail-on list.
+# rhiza-task still appends `docutils` itself because marimo is in the task registry.
+license-ignore-packages = ["scipy"]
+
 # Not set, on purpose:
 #   source-folder      -- the default `src` is already this repo's layout.
 #   layers             -- `python` is detected from pyproject.toml.
