@@ -1,7 +1,7 @@
 """Generate the README demo image comparing HRP methods."""
 
 # /// script
-# requires-python = ">=3.11"
+# requires-python = ">=3.12"
 # dependencies = [
 #     "kaleido",
 #     "numpy",
