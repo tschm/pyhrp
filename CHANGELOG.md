@@ -5,6 +5,52 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com),
 and entries are generated from [Conventional Commits](https://www.conventionalcommits.org).
 
+## [2.3.6] - 2026-12-20
+
+### New Features
+- Allocate over a covariance operator in O(n) memory (#820)
+
+### Bug Fixes
+- Reject a cluster tree that does not match the covariance columns (#814) (#817)
+- Exempt scipy from license compliance scan (#845)
+
+### Documentation
+- *(paper)* Reframe around a pluggable risk model and CLA-constrained HRP (#821)
+- *(paper)* Cite Schmelzer & Hastie for the CLA and cvxcla for the results (#822)
+- *(paper)* Cite cvxcla by Schmelzer alone, matching its corrected CITATION.cff (#823)
+
+### Dependencies
+- *(deps)* Use rhiza's downstream dependabot config (#839)
+
+### Maintenance
+- Share the hrp/schur_hrp pipeline and narrow hrp.__all__ (#815) (#818)
+- Chore(deps-dev)(deps-dev): bump the python-dependencies group with 3 updates (#819)
+- Chore(deps-dev)(deps-dev): bump the python-dependencies group with 2 updates (#825)
+- Chore(deps)(deps): bump the github-actions group with 2 updates (#824)
+- Chore(deps)(deps): bump the github-actions group with 8 updates (#826)
+- Chore(deps-dev)(deps-dev): bump hypothesis (#827)
+- Chore(deps)(deps): bump the github-actions group with 10 updates (#828)
+- Chore(deps-dev)(deps-dev): bump the python-dependencies group with 3 updates (#829)
+- Chore(deps-dev)(deps-dev): bump the python-dependencies group with 2 updates (#830)
+- Chore(deps-dev)(deps-dev): bump the python-dependencies group with 3 updates (#832)
+- Chore(deps)(deps): bump the github-actions group with 9 updates (#831)
+- Chore(deps-dev)(deps-dev): bump kaleido (#834)
+- Chore(deps)(deps): bump the github-actions group with 8 updates (#833)
+- Chore(deps-dev)(deps-dev): bump the python-dependencies group with 2 updates (#835)
+- Update rhiza to v1.13.0 (#836)
+- Chore(deps)(deps): bump the github-actions group with 5 updates (#837)
+- Update rhiza to v1.14.0 (#840)
+- Update rhiza to v1.14.1 (#841)
+- Update rhiza to v1.14.2 (#842)
+- Update rhiza to v1.14.3 (#843)
+- Update rhiza to v1.15.0 (#844)
+- Update rhiza to v1.15.1 (#846)
+- Chore(deps-dev)(deps-dev): bump the python-dependencies group with 2 updates (#847)
+- Update rhiza to v1.15.2 (#848)
+- Chore(deps-dev)(deps-dev): bump the python-dependencies group with 3 updates (#849)
+- Update rhiza to v1.15.3 (#850)
+- Drop support for Python 3.11 (#851)
+
 ## [2.3.5] - 2026-09-29
 
 ### Maintenance
@@ -114,6 +160,7 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Merge pull request #710 from tschm/test/100-percent-coverage
 - Support Python 3.11 (#712)
 - Extract plotly dendrogram rendering into pyhrp.plot (#713)
+- Bump version 2.3.2 → 2.3.3
 
 ## [2.3.2] - 2026-06-16
 
@@ -168,14 +215,20 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Remove duplicate uses keys in workflow files
 
 ### Maintenance
+- Bump rhiza to v0.17.0
+- Apply rhiza sync v0.17.0
 - Upgrade actions/checkout to v6.0.2
 - Remove lowest_deps.yml (now in rhiza_ci)
+- Bump rhiza to v0.18.4
 - Apply rhiza sync v0.18.4
 - Add classifiers to pyproject.toml
 - Add pip dependabot entry for .rhiza/requirements
 - Chore(deps)(deps): bump the python-dependencies group with 2 updates
+- Bump rhiza reusable workflows from v0.16.0 to v0.18.4
 - Chore(deps)(deps): bump the github-actions group with 9 updates
 - Chore(deps)(deps): bump the python-dependencies group with 3 updates
+- Bump rhiza to v0.18.8
+- Bump rhiza to v0.18.8
 
 ### Other Changes
 - Merge origin/main into rhiza_v0.17.0
@@ -206,6 +259,10 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 
 ## [2.2.3] - 2026-05-27
 
+### Maintenance
+- Bump rhiza to v0.16.0
+- Apply rhiza sync v0.16.0
+
 ### Other Changes
 - Merge branch 'main' into rhiza_v0.16.0
 - Merge pull request #689 from tschm/rhiza_v0.16.0
@@ -231,13 +288,15 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Use Generic[T] to keep Node subscriptable on older CI Python
 
 ### Maintenance
+- Update Rhiza template to v0.10.9
+- Sync with Rhiza template v0.10.9
 - Update CHANGELOG.md for v2.2.0
+- Bump rhiza template to v0.11.0
 - Sync with rhiza v0.11.0
 - Sync with rhiza v0.16.1
+- Bump rhiza to v0.15.3
 - Apply rhiza sync v0.15.3
 - Remove blank line from .python-version
-- Apply rhiza sync v0.16.0
-- Apply rhiza sync v0.17.0
 - Increase coverage to 100% by testing TypeError guard branches
 - Remove cvx-linalg dependency
 
@@ -416,8 +475,6 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 - Sync with Rhiza template v0.10.7
 - Add github-book and github-marimo template bundles
 - Sync github-book and github-marimo template bundles
-- Update Rhiza template to v0.10.9
-- Sync with Rhiza template v0.10.9
 
 ### Other Changes
 - Merge pull request #636 from tschm/rhiza/24970578129
@@ -449,6 +506,9 @@ and entries are generated from [Conventional Commits](https://www.conventionalco
 ### Documentation
 - Add coverage badge to README
 - Add API reference page with mkdocstrings for all modules
+
+### Dependencies
+- *(deps)* Bump python-dotenv
 
 ### Maintenance
 - Chore(deps)(deps): bump requests from 2.32.5 to 2.33.0
