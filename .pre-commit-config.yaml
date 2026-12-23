@@ -111,7 +111,7 @@ repos:
         additional_dependencies: [numpy, polars]
 
   - repo: https://github.com/Jebel-Quant/rhiza-hooks
-    rev: 26508c4b9937614ea5428bd7c85607e2dca13c73  # frozen: v2.0.0
+    rev: 1a37b31414032a587273e9d40da75710c4e9ca32  # frozen: v2.0.1
     hooks:
       # Migrated from rhiza
       - id: check-rhiza-workflow-names
