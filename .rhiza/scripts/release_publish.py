@@ -1,3 +1,5 @@
+# Copyright (c) 2025 Jebel Quant Research
+# SPDX-License-Identifier: MIT
 """Fail-closed publisher guards shared by the shipped GitHub release workflows.
 
 Run with Python 3.11+ from the checked-out release root. Configuration comes from
