@@ -1,3 +1,6 @@
+# Copyright (c) 2025 Jebel Quant Research
+# SPDX-License-Identifier: MIT
+#
 ## Makefile (template-owned) -- synced from rhiza's `core` bundle. Edit it there.
 #
 # A compatibility shim, not the documented interface -- that is `uv run rhiza-task <task>`.
