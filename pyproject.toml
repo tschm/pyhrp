@@ -97,7 +97,9 @@ typechecker = "both"
 # test_version_follows_semver (empty string against the semver regex) and the git-tag
 # comparison (InvalidVersion on ""). 0.6.0 is the first release that asks whether the
 # version is dynamic and skips those two assertions; there is no older version to pin.
-pytest-rhiza = "pytest-rhiza==0.6.0"
+#
+# Raised 0.6.0 -> 0.9.0 to pick up the newer checks; 0.6.0 stays the oldest that works here.
+pytest-rhiza = "pytest-rhiza==0.9.0"
 
 # scipy is BSD-3-Clause, but its wheel's License metadata is the whole bundled LICENSES
 # text, which includes the vendored libgfortran/libquadmath runtime -- "GPL-3.0-or-later
