@@ -84,5 +84,5 @@ def market_data(resource_dir: Path) -> dict:
     Returns:
         dict: A dictionary containing market data loaded from JSON.
     """
-    with open(resource_dir / "market_data.json") as f:
+    with open(resource_dir / "market_data.json", encoding="utf-8") as f:
         return json.load(f)
